@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebCraft | Learn Web Development</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f8ff;
+            color: #243047;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION BAR */
+
+        header {
+            background-color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5eaf2;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #2457d6;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #334155;
+            margin-left: 25px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2457d6;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 75px 8%;
+            gap: 40px;
+            background: linear-gradient(120deg, #eaf1ff, #ffffff);
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #dce8ff;
+            color: #2457d6;
+            padding: 7px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            line-height: 1.2;
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #3267e8;
+        }
+
+        .hero p {
+            color: #64748b;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2457d6;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #173eaa;
+        }
+
+        .hero img {
+            width: 45%;
+            max-width: 500px;
+            border-radius: 18px;
+            border: 5px solid white;
+            box-shadow: 0 12px 35px rgba(20, 40, 80, 0.15);
+        }
+
+        /* COMMON SECTION STYLING */
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            color: #172554;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: #64748b;
+        }
+
+        /* ABOUT SECTION */
+
+        .about {
+            background-color: white;
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .about-content p {
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        /* LEARNING CARDS */
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card h3 {
+            color: #2457d6;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* LEARNING JOURNEY */
+
+        .journey {
+            background-color: #eaf1ff;
+        }
+
+        .journey-box {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 14px;
+            border-left: 5px solid #3267e8;
+        }
+
+        .journey-box h3 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .journey-box ul {
+            padding-left: 22px;
+            color: #52627a;
+        }
+
+        .journey-box li {
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact {
+            background-color: white;
+            text-align: center;
+        }
+
+        .contact p {
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        footer span {
+            color: #8db2ff;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero img {
+                width: 100%;
+            }
+
+            .cards {
+                align-items: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+
+        <div class="logo">WebCraft.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Learning</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <span class="tag">YOUR WEB DEVELOPMENT JOURNEY STARTS HERE</span>
+
+            <h1>
+                Build Your First
+                <span>Website</span>
+                With Confidence.
+            </h1>
+
+            <p>
+                Explore the world of web development.
+                Learn how websites are structured, designed
+                and created using modern web technologies.
+                Start with the basics and turn your ideas
+                into real digital experiences.
+            </p>
+
+            <a href="#courses" class="btn">Explore Learning</a>
+
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+            alt="Laptop showing a web development workspace">
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <div class="section-heading">
+
+            <h2>What Is Web Development?</h2>
+
+            <p>Understanding the foundation of the digital world.</p>
+
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                Web development is the process of creating
+                websites and web applications that people
+                use every day.
+            </p>
+
+            <p>
+                Every website has a structure, design and
+                functionality. HTML creates the structure,
+                CSS controls the appearance, and JavaScript
+                adds interactive features.
+            </p>
+
+            <p>
+                Learning web development helps us understand
+                how digital experiences are built from scratch.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEARNING SECTION -->
+
+    <section id="courses">
+
+        <div class="section-heading">
+
+            <h2>Explore What You Can Learn</h2>
+
+            <p>Start with the essential technologies of web development.</p>
+
+        </div>
+
+        <div class="cards">
+
+            <!-- HTML CARD -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=700&q=85"
+                    alt="HTML coding on a computer">
+
+                <div class="card-content">
+
+                    <h3>HTML - Structure</h3>
+
+                    <p>
+                        HTML stands for HyperText Markup Language.
+                        It provides the basic structure of a webpage
+                        using headings, paragraphs, images and links.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CSS CARD -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=700&q=85"
+                    alt="Creative web design workspace">
+
+                <div class="card-content">
+
+                    <h3>CSS - Styling</h3>
+
+                    <p>
+                        CSS stands for Cascading Style Sheets.
+                        It makes webpages attractive with colors,
+                        fonts, layouts, borders and animations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- JAVASCRIPT CARD -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85"
+                    alt="Technology and digital learning">
+
+                <div class="card-content">
+
+                    <h3>JavaScript - Interaction</h3>
+
+                    <p>
+                        JavaScript adds functionality to websites.
+                        It helps create interactive buttons, dynamic
+                        content and useful web features.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEARNING JOURNEY SECTION -->
+
+    <section class="journey">
+
+        <div class="section-heading">
+
+            <h2>My Learning Journey</h2>
+
+            <p>Small steps today, better skills tomorrow.</p>
+
+        </div>
+
+        <div class="journey-box">
+
+            <h3>My Web Development Goals</h3>
+
+            <ul>
+
+                <li>Understand the basic structure of HTML documents.</li>
+
+                <li>Learn and practise essential HTML tags.</li>
+
+                <li>Apply colors, borders and text formatting using CSS.</li>
+
+                <li>Create attractive and user-friendly webpages.</li>
+
+                <li>Build practical projects to improve my skills.</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+
+            <h2>Let's Start Creating!</h2>
+
+        </div>
+
+        <p>
+            Every expert was once a beginner.
+            Keep learning, keep practising and keep building.
+        </p>
+
+        <a href="#home" class="btn">Back to Top</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 <span>WebCraft</span>.
+            Created as a Week 1 HTML Assignment.
+        </p>
+
+        <p>Learn. Create. Grow.</p>
+
+    </footer>
+
+</body>
+
+</html>

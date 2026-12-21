@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechNova - Technology Gallery</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            color: #243247;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #102b50;
+            color: white;
+            padding: 25px 8%;
+            text-align: center;
+            border-bottom: 4px solid #4b91e2;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            text-align: center;
+            padding: 45px 20px;
+            background-color: #e4efff;
+        }
+
+        .intro h2 {
+            color: #174a85;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .intro p {
+            color: #53657c;
+            line-height: 1.7;
+        }
+
+        /* GALLERY */
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 45px 6%;
+        }
+
+        .card {
+            width: 280px;
+            background-color: white;
+            border: 2px solid #d7e3f2;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #2875d0;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-bottom: 3px solid #2875d0;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #174a85;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* FEATURE SECTION */
+
+        .feature {
+            margin: 10px 8% 45px;
+            padding: 30px;
+            text-align: center;
+            background-color: #dceaff;
+            border: 2px dashed #2875d0;
+            border-radius: 12px;
+        }
+
+        .feature h2 {
+            color: #174a85;
+            margin-bottom: 12px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #102b50;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            .gallery {
+                padding: 25px 15px;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .intro h2 {
+                font-size: 24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>TechNova</h1>
+
+        <p>Explore the World of Modern Technology</p>
+
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+
+        <h2>Technology Image Gallery</h2>
+
+        <p>
+            Technology is changing the world around us.
+            Explore different areas of technology through
+            this collection of images.
+        </p>
+
+    </section>
+
+
+    <!-- IMAGE GALLERY -->
+
+    <section class="gallery">
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                alt="Laptop displaying a programming workspace"
+                width="280"
+                height="190">
+
+            <div class="card-content">
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Web development involves creating websites
+                    using technologies such as HTML, CSS
+                    and JavaScript.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700"
+                alt="Computer hardware and electronic components"
+                width="280"
+                height="190">
+
+            <div class="card-content">
+
+                <h3>Computer Technology</h3>
+
+                <p>
+                    Computer technology helps people process,
+                    store and manage information efficiently.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=700"
+                alt="Cybersecurity digital network visualization"
+                width="280"
+                height="190">
+
+            <div class="card-content">
+
+                <h3>Cybersecurity</h3>
+
+                <p>
+                    Cybersecurity protects computer systems,
+                    networks and information from digital threats.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                alt="People working with digital technology"
+                width="280"
+                height="190">
+
+            <div class="card-content">
+
+                <h3>Digital Innovation</h3>
+
+                <p>
+                    Digital innovation uses modern technology
+                    to develop creative ideas and solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURE SECTION -->
+
+    <section class="feature">
+
+        <h2>Technology Shapes Our Future</h2>
+
+        <p>
+            Learn new skills, explore new ideas
+            and become part of the digital world.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 TechNova | Technology Image Gallery</p>
+
+        <p>Learn • Explore • Create</p>
+
+    </footer>
+
+</body>
+
+</html>
